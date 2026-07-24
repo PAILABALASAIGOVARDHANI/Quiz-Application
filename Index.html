@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Online Quiz</h1>
+
+
+<!-- User Details Form -->
+
+<div id="user-form">
+
+<h2>Participant Details</h2>
+
+<input type="text" id="name" placeholder="Enter Name">
+
+<input type="email" id="email" placeholder="Enter Email">
+
+<input type="text" id="phone" placeholder="Enter Phone Number">
+
+
+<button onclick="startQuiz()">Start Quiz</button>
+
+</div>
+
+
+
+<!-- Quiz Section -->
+
+<div id="quiz-section" class="hide">
+
+
+<h2 id="question"></h2>
+
+
+<div id="options">
+
+<button class="option"></button>
+<button class="option"></button>
+<button class="option"></button>
+<button class="option"></button>
+
+</div>
+
+
+<button id="next">Next</button>
+
+
+</div>
+
+
+
+<!-- Result -->
+
+<div id="result" class="hide">
+
+<h2>Quiz Result</h2>
+
+<p id="user-result"></p>
+
+<h2 id="score"></h2>
+
+
+<button onclick="location.reload()">
+Restart Quiz
+</button>
+
+
+
+</div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
