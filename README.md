@@ -40,6 +40,7 @@ This project demonstrates JavaScript fundamentals including DOM manipulation, ev
 
 This project focuses on creating a smooth and user-friendly interface while implementing the core concepts of front-end web development. It demonstrates the effective use of **HTML** for page structure, **CSS** for responsive design and styling, and **JavaScript** for handling application logic, DOM manipulation, event handling, score calculation, and dynamic question management.
 
+
 The project follows a clean and organized structure, making the source code easy to understand, maintain, and extend. New questions can be added effortlessly, and additional features such as timers, difficulty levels, leaderboards, API integration, user authentication, and local storage can be incorporated in future versions.
 
 This project not only demonstrates technical proficiency in front-end web development but also emphasizes responsive design, code organization, and user experience. It serves as an excellent beginner-to-intermediate portfolio project for showcasing practical web development skills and understanding of modern JavaScript programming.
