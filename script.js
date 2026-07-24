@@ -38,12 +38,12 @@ q:"6. Which is a JavaScript framework?",
 o:["React","HTML","CSS","SQL"],
 a:"React"
 },
-
 {
-q:"7. Which tag creates a paragraph?",
-o:["<p>","<h1>","<div>","<img>"],
-a:"<p>"
+    q: "7. Which symbol is used for single-line comments in JavaScript?",
+    o: ["//", "/*", "#", "<!--"],
+    a: "//"
 },
+
 
 {
 q:"8. Which stores data in browser?",

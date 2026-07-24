@@ -36,7 +36,15 @@ A responsive and interactive Quiz Application built using
 
 The **Quiz Application** is a responsive web application built using **HTML, CSS, and JavaScript**. It allows users to answer multiple-choice questions, calculates their score instantly, and displays the final result after the quiz is completed.
 
-This project demonstrates JavaScript fundamentals including DOM manipulation, event handling, arrays, objects, functions, and dynamic content rendering.
+This project demonstrates JavaScript fundamentals including DOM manipulation, event handling, arrays, objects, functions, and dynamic content rendering.The application presents one question at a time with multiple answer options. Users can select an answer, navigate through the questions, and receive their final score immediately after completing the quiz. The application evaluates responses automatically and provides an interactive experience through dynamic content rendering and real-time user interaction.
+
+This project focuses on creating a smooth and user-friendly interface while implementing the core concepts of front-end web development. It demonstrates the effective use of **HTML** for page structure, **CSS** for responsive design and styling, and **JavaScript** for handling application logic, DOM manipulation, event handling, score calculation, and dynamic question management.
+
+The project follows a clean and organized structure, making the source code easy to understand, maintain, and extend. New questions can be added effortlessly, and additional features such as timers, difficulty levels, leaderboards, API integration, user authentication, and local storage can be incorporated in future versions.
+
+This project not only demonstrates technical proficiency in front-end web development but also emphasizes responsive design, code organization, and user experience. It serves as an excellent beginner-to-intermediate portfolio project for showcasing practical web development skills and understanding of modern JavaScript programming.
+
+Overall, the Quiz Application is a simple yet effective project that combines functionality, interactivity, and responsive design to deliver an enjoyable quiz experience while reinforcing fundamental web development concepts.
 
 ---
 
@@ -162,19 +170,19 @@ Once the application is running in your browser, follow these steps:
 
 ## 🏠 Home Page
 
-![Home Page](screenshots/home.png)
+![Home Page](screenshots/Home.png)
 
 ---
 
 ## ❓ Quiz Page
 
-![Quiz Page](screenshots/quiz.png)
+![Quiz Page](screenshots/Quiz.png)
 
 ---
 
 ## 🏆 Result Page
 
-![Result Page](screenshots/result.png)
+![Result Page](screenshots/Result.png)
 # 🚀 Future Enhancements
 
 The following features can be added in future versions to improve the functionality and user experience of the Quiz Application:
